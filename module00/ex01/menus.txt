@@ -1,0 +1,241 @@
+menus.txt                                               
+# **Section One: List of All Foods Identified in the Fridge**
+
+After reviewing the image, here is a list of the foods and products visible in the fridge, noting that some packages are not completely clear.
+
+### **1. Vegetables**
+
+- Carrots.
+- Red peppers.
+- Green peppers.
+- Leafy vegetables (lettuce).
+- Grated carrots.
+- Cherry tomatoes.
+- Ready-made vegetable and salad mix.
+
+### **2. Fruits**
+
+- Strawberries.
+- Grapes.
+- Apples.
+- Oranges or citrus fruits.
+- Yellow fruit pieces (possibly pineapple or melon).
+
+### **3. Meat and Proteins**
+
+- Packaged cold meat slices (type unclear).
+- Eggs.
+
+### **4. Dairy Products and Cheese**
+
+- Regular milk.
+- Almond milk.
+- Yogurt.
+- Skyr yogurt.
+- St Môret cream cheese.
+- Other types of cheese.
+- Various dairy products.
+
+### **5. Sauces and Condiments**
+
+- Ketchup.
+- Mustard.
+- Mayonnaise.
+- Pickles.
+- Sauces stored in glass jars.
+- Salad dressing or toppings.
+
+### **6. Drinks**
+
+- Orange juice.
+- Coca-Cola.
+- Mineral water.
+- Sparkling water.
+
+# **Section Two: Five-Day Dinner Meal Plan**
+
+All meals are designed to be suitable for children, without using hot peppers, while considering that Day 3 is for five people.
+
+| Day   | Meal                                          | Number of People | Preparation Time |
+| ----- | --------------------------------------------- | ---------------- | ---------------- |
+| Day 1 | Chicken pasta with cheese and vegetables      | 4                | 25 minutes       |
+| Day 2 | Chicken sandwiches with vegetables and cheese | 4                | 25 minutes       |
+| Day 3 | Chicken pasta with tomato sauce               | 5                | 30 minutes       |
+| Day 4 | Vegetable and cheese omelette                 | 4                | 20 minutes       |
+| Day 5 | Rice with chicken and vegetables              | 4                | 30 minutes       |
+
+## **Meal Details and Ingredients Used**
+
+**Day 1: Chicken Pasta with Cheese**
+
+**Preparation Time: 25 minutes**
+
+**From the fridge:**
+
+- Grated carrots.
+- Red and green peppers.
+- Milk.
+- Cheese.
+- Lettuce and cherry tomatoes.
+
+**Additional Shopping:**
+
+- 400 g pasta.
+- 500 g chicken.
+- Onion and garlic.
+
+**Day 2: Chicken Sandwiches with Vegetables**
+
+**Preparation Time: 25 minutes**
+
+**From the fridge:**
+
+- Lettuce.
+- Grated carrots.
+- Cherry tomatoes.
+- Cheese.
+- Yogurt.
+- Mustard.
+
+**Additional Shopping:**
+
+- 500 g chicken.
+- Tortilla bread.
+- Onion.
+
+**Day 3: Chicken Pasta with Tomato Sauce**
+
+For 5 people and free from nuts.
+
+**Preparation Time: 30 minutes**
+
+**From the fridge:**
+
+- Green peppers.
+- Carrots.
+- Cheese.
+- Lettuce.
+- Cherry tomatoes.
+
+**Additional Shopping:**
+
+- 500 g pasta.
+- 700 g chicken.
+- Tomato sauce.
+- Onion and garlic.
+
+Make sure all ingredients are free from nuts and traces of nuts, depending on Sam's allergy level. Use clean, separate utensils and do not use the almond milk available in the fridge.
+
+**Day 4: Vegetable and Cheese Omelette**
+
+**Preparation Time: 20 minutes**
+
+**From the fridge:**
+
+- Eggs.
+- Carrots.
+- Red and green peppers.
+- Cheese.
+- Lettuce and tomatoes.
+
+**Additional Shopping:**
+
+- Arabic bread.
+- Onion.
+
+**Day 5: Rice with Chicken and Vegetables**
+
+**Preparation Time: 30 minutes**
+
+**From the fridge:**
+
+- Carrots.
+- Red and green peppers.
+- Cherry tomatoes.
+
+**Additional Shopping:**
+
+- 600 g chicken.
+- Rice.
+- Onion and garlic.
+
+It is preferable to use quick-cooking rice or previously cooked rice that has been stored safely.
+
+# **Section Three: Additional Shopping List by Department**
+
+This is the shopping list needed to complete the five-day meal plan, with estimated prices in Jordanian Dinars.
+
+## **1. Meat and Poultry Department**
+
+| Item    | Quantity | Price     |
+| ------- | -------- | --------- |
+| Chicken | 2.3 kg   | 12.00 JOD |
+
+## **2. Grains and Bakery Department**
+
+| Item           | Quantity                            | Price    |
+| -------------- | ----------------------------------- | -------- |
+| Pasta          | 1 kg                                | 1.70 JOD |
+| Rice           | 1 kg                                | 1.50 JOD |
+| Tortilla bread | One or two packs, depending on size | 2.00 JOD |
+| Arabic bread   | Suitable quantity                   | 1.00 JOD |
+
+## **3. Vegetables Department**
+
+| Item   | Quantity | Price    |
+| ------ | -------- | -------- |
+| Onions | 1 kg     | 1.00 JOD |
+| Garlic | One bulb | 0.40 JOD |
+
+## **4. Sauces and Condiments Department**
+
+| Item         | Quantity       | Price    |
+| ------------ | -------------- | -------- |
+| Tomato sauce | Two containers | 2.00 JOD |
+
+## **5. Dairy Products Department**
+
+No additional purchases are necessary from this department because cheese, milk, and yogurt are already available in the fridge.
+
+**Shopping Budget Summary**
+
+Total meat and poultry
+
+12.00 JOD
+
+Total grains and bakery products
+
+6.20 JOD
+
+Total vegetables
+
+1.40 JOD
+
+Total sauces
+
+2.00 JOD
+
+**Grand Total**
+
+# **21.60 JOD**
+
+Allocated Budget
+
+50.00 JOD
+
+**Remaining Amount**
+
+# **28.40 JOD**
+
+Prices are estimates and are not confirmed prices from a specific store.
+
+**Final Results:**
+
+- 5 different dinner meals.
+- 4 people on regular days and 5 people on Day 3.
+- Meals suitable for children without spicy food.
+- Maximum use of the products available in the fridge.
+- Consideration of Sam's nut allergy.
+- Preparation time does not exceed 30 minutes per meal.
+- Additional shopping stays within the 50 JOD budget.
+
